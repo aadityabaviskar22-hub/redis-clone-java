@@ -1,0 +1,27 @@
+# Java build files
+*.jar
+*.class
+target/
+out/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
